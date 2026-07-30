@@ -40,7 +40,7 @@ the result immediately on a real OpenStreetMap base map.
 
 ## Quick start
 
-You need Node.js 20.9 or newer and pnpm.
+You need Node.js 22.13 or newer and pnpm.
 
 ```sh
 git clone https://github.com/kevtoe/openlayers-style-studio.git
