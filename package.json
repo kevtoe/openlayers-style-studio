@@ -46,7 +46,7 @@
     "ol-ext": "4.0.38",
     "react": "19.2.8",
     "react-dom": "19.2.8",
-    "tailwind-merge": "^2.6.0"
+    "tailwind-merge": "^3.6.0"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.1",
