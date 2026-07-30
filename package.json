@@ -8,7 +8,7 @@
     "type": "git",
     "url": "https://github.com/kevtoe/openlayers-style-studio.git"
   },
-  "homepage": "https://github.com/kevtoe/openlayers-style-studio#readme",
+  "homepage": "https://openlayers-style-studio.vercel.app",
   "private": false,
   "packageManager": "pnpm@11.1.1",
   "engines": {

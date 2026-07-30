@@ -10,6 +10,11 @@
 </p>
 
 <p align="center">
+  <a href="https://openlayers-style-studio.vercel.app"><strong>Open the live demo</strong></a>
+</p>
+
+<p align="center">
+  <a href="https://openlayers-style-studio.vercel.app"><img alt="Live demo" src="https://img.shields.io/badge/live-demo-5b3df5"></a>
   <a href="https://github.com/kevtoe/openlayers-style-studio/actions/workflows/quality.yml"><img alt="Quality checks" src="https://github.com/kevtoe/openlayers-style-studio/actions/workflows/quality.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-blue.svg"></a>
   <img alt="OpenLayers 10" src="https://img.shields.io/badge/OpenLayers-10-1f6b75">
@@ -40,7 +45,8 @@ the result immediately on a real OpenStreetMap base map.
 
 ## Quick start
 
-You need Node.js 22.13 or newer and pnpm.
+Try the [hosted demo](https://openlayers-style-studio.vercel.app), or run it
+locally with Node.js 22.13 or newer and pnpm.
 
 ```sh
 git clone https://github.com/kevtoe/openlayers-style-studio.git
